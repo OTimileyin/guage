@@ -90,3 +90,14 @@ func TestBase32ByteAlphabet(t *testing.T) {
 		}
 	}
 }
+
+func TestUnknownKeysBoundaries(t *testing.T) {
+	t.Parallel()
+	if got := unknownKeys(nil); got != "" {
+		t.Fatalf("no undecoded keys: got %q, want an empty string", got)
+	}
+	got := unknownKeys([]toml.Key{{"zeta"}, {"accounts", "colour"}})
+	if want := "accounts.colour, zeta"; got != want {
+		t.Fatalf("two undecoded keys: got %q, want %q", got, want)
+	}
+}
