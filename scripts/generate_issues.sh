@@ -239,7 +239,11 @@ backlog() {
     '7.151	type: test	area: model	test(severity): pin MarshalJSON boundary behaviour at internal/model/severity.go:38' \
     '7.152	type: test	area: model	test(severity): pin rank boundary behaviour at internal/model/severity.go:45' \
     '7.153	type: test	area: model	test(severity): pin UnmarshalJSON boundary behaviour at internal/model/severity.go:53' \
-    '7.154	type: test	area: policy	test(decode): pin unknownKeys boundary behaviour at internal/policy/decode.go:54' \
+    '7.154	type: test	area: model	test(main): pin String boundary behaviour at cmd/stellar-gauge/main.go:138' \
+    '7.155	type: test	area: model	test(main): pin Set boundary behaviour at cmd/stellar-gauge/main.go:140' \
+    '7.156	type: test	area: model	test(main): pin Len boundary behaviour at cmd/stellar-gauge/main.go:145' \
+    '7.157	type: test	area: model	test(main): pin newFlagSet boundary behaviour at cmd/stellar-gauge/main.go:147' \
+    '7.158	type: test	area: policy	test(decode): pin unknownKeys boundary behaviour at internal/policy/decode.go:54' \
     'G1	type: test	area: rules	gate: every P0 requirement has passing tests' \
     'G2	type: test	area: rules	gate: every scenario has a fixture and expected findings' \
     'G3	type: test	area: cli	gate: fail-closed paths all exit non-zero' \
